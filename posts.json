@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-22",
+    "product": "Logitech Wave Keys Wireless Ergonomic Keyboard",
+    "title": "Comfortable ergonomic typing for everyday work",
+    "summary": "The Logitech Wave Keys is a compact wireless ergonomic keyboard designed to reduce wrist strain during extended typing sessions. It suits remote workers and office professionals looking for an accessible, comfortable typing posture without a steep learning curve.",
+    "pros": [
+      "Cushioned palm rest and ergonomic wave layout",
+      "Compact design that still includes a number pad",
+      "Seamless multi-device connectivity via Bluetooth or Logi Bolt"
+    ],
+    "cons": [
+      "Palm rest is fixed and non-detachable",
+      "Lacks key backlighting"
+    ],
+    "verdict": "An approachable and space-saving ergonomic keyboard ideal for comfortable daily office use.",
+    "link": "https://www.amazon.ae/s?k=Logitech+Wave+Keys+wireless+ergonomic+keyboard",
+    "sources": []
+  },
+  {
     "date": "2026-11-21",
     "product": "Lenovo Legion Go",
     "title": "Lenovo Legion Go: A Feature-Packed Handheld Gaming PC",
