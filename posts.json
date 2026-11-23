@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-11-23",
+    "product": "Apple iPad Air 11-inch (M2, 2024)",
+    "title": "Versatile Mid-Tier Tablet Powered by M2",
+    "summary": "The 2024 11-inch iPad Air updates Apple's mid-range tablet line with the M2 chip and a landscape-oriented front-facing camera. It is designed for students, creatives, and everyday users seeking near-flagship performance at a lower price than the iPad Pro.",
+    "pros": [
+      "Fast M2 chip performance",
+      "Relocated landscape front camera for better video calls",
+      "Support for Apple Pencil Pro"
+    ],
+    "cons": [
+      "Display is limited to a 60Hz refresh rate",
+      "Lacks OLED technology found on the Pro models",
+      "Key accessories are sold separately"
+    ],
+    "verdict": "A powerful and balanced tablet option for users who want high performance without paying flagship iPad Pro prices.",
+    "link": "https://www.amazon.ae/s?k=Apple+iPad+Air+11+inch+M2+2024",
+    "sources": []
+  },
+  {
     "date": "2026-11-22",
     "product": "Logitech Wave Keys Wireless Ergonomic Keyboard",
     "title": "Comfortable ergonomic typing for everyday work",
