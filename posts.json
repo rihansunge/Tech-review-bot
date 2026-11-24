@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-11-24",
+    "product": "Sonos Ace",
+    "title": "Sonos Ace Premium Wireless Headphones",
+    "summary": "The Sonos Ace is a high-end over-ear wireless headphone featuring active noise cancellation, spatial audio, and a unique sound swap feature for Sonos soundbars. It suits home theater enthusiasts and travelers who want top-tier noise cancellation and seamless TV audio integration.",
+    "pros": [
+      "One-touch TV audio swap with compatible Sonos soundbars",
+      "Excellent active noise cancellation and transparency modes",
+      "Comfortable, lightweight design with premium materials"
+    ],
+    "cons": [
+      "High retail price",
+      "Does not stream music via Wi-Fi directly from the Sonos app",
+      "TV audio swap feature relies on specific Sonos soundbar models"
+    ],
+    "verdict": "A compelling luxury headphone choice, especially for home theater lovers already invested in the Sonos ecosystem.",
+    "link": "https://www.amazon.ae/s?k=Sonos+Ace+wireless+over+ear+headphones",
+    "sources": []
+  },
+  {
     "date": "2026-11-23",
     "product": "Apple iPad Air 11-inch (M2, 2024)",
     "title": "Versatile Mid-Tier Tablet Powered by M2",
