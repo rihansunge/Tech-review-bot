@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-11-27",
+    "product": "Logitech MX Brio 4K Webcam",
+    "title": "High-End 4K Webcam for Professionals",
+    "summary": "The Logitech MX Brio is a premium 4K webcam designed for remote workers, creators, and professionals seeking sharp video performance. It pairs an updated image sensor with detailed customization options through Logitech software to deliver strong low-light clarity and realistic color accuracy. It suits anyone looking to significantly upgrade their video calling setup beyond built-in laptop cameras.",
+    "pros": [
+      "Crisp 4K video resolution with good low-light performance",
+      "Physical privacy shutter and Show Mode for tilting the lens down",
+      "Extensive image tweaking options via Logi Options+ and G HUB"
+    ],
+    "cons": [
+      "Relatively high price compared to standard 1080p options",
+      "Larger and heavier body than typical webcams",
+      "Built-in microphone quality is adequate but bested by dedicated mics"
+    ],
+    "verdict": "A top-tier webcam choice for professionals and creators willing to invest in outstanding video quality and fine controls.",
+    "link": "https://www.amazon.ae/s?k=Logitech+MX+Brio+4K+Webcam",
+    "sources": []
+  },
+  {
     "date": "2026-11-25",
     "product": "Apple Watch Series 9",
     "title": "Apple Watch Series 9: Faster Performance and Intuitive Double Tap",
