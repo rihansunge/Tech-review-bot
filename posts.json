@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-11-28",
+    "product": "Apple Watch Ultra 2",
+    "title": "Rugged Premium Smartwatch for Power Users",
+    "summary": "The Apple Watch Ultra 2 is a high-end, durable smartwatch featuring a titanium case and a bright display. It is tailored for athletes, outdoor adventurers, and iPhone users who want maximum battery life and robust tracking capabilities.",
+    "pros": [
+      "Exceptionally bright 3000-nit display",
+      "Multi-day battery life for an Apple Watch",
+      "Durable titanium build with strong water resistance"
+    ],
+    "cons": [
+      "Large and bulky design on smaller wrists",
+      "High price compared to standard models",
+      "Requires an iPhone to function"
+    ],
+    "verdict": "The Apple Watch Ultra 2 is the best smartwatch option for iPhone users seeking maximum durability, screen visibility, and battery longevity.",
+    "link": "https://www.amazon.ae/s?k=Apple+Watch+Ultra+2",
+    "sources": []
+  },
+  {
     "date": "2026-11-27",
     "product": "Logitech MX Brio 4K Webcam",
     "title": "High-End 4K Webcam for Professionals",
