@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-04",
+    "product": "Samsung Galaxy Buds3 Pro",
+    "title": "Feature-Rich Premium Earbuds for Samsung Users",
+    "summary": "The Samsung Galaxy Buds3 Pro are flagship true wireless earbuds featuring a redesigned stem layout, active noise cancellation, and high-resolution audio support. They are ideal for Android users looking for premium sound, especially those heavily invested in the Samsung Galaxy ecosystem.",
+    "pros": [
+      "Strong active noise cancellation and sound quality",
+      "Comfortable stem design with pinch and swipe controls",
+      "Seamless integration and exclusive audio features for Samsung devices"
+    ],
+    "cons": [
+      "Advanced features require a compatible Samsung Galaxy phone",
+      "Design shift from previous generations may not appeal to everyone",
+      "Higher price tier compared to base models"
+    ],
+    "verdict": "An impressive, feature-packed wireless earbud option best suited for Samsung phone owners.",
+    "link": "https://www.amazon.ae/s?k=Samsung+Galaxy+Buds3+Pro+wireless+earbuds",
+    "sources": []
+  },
+  {
     "date": "2026-11-29",
     "product": "Bose QuietComfort Ultra Earbuds",
     "title": "Top-Tier Noise Canceling in a Compact Package",
