@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-05",
+    "product": "Apple iPad Pro 13-inch (M4, 2024)",
+    "title": "Ultra-thin flagship tablet with a stunning OLED display",
+    "summary": "The 13-inch iPad Pro (M4) is Apple's high-end tablet featuring an extraordinarily thin chassis, powerful M4 processor, and a dual-layer Tandem OLED display. It is designed for creative professionals, mobile power users, and anyone seeking the highest quality tablet experience available.",
+    "pros": [
+      "Vibrant and extremely bright Tandem OLED screen",
+      "Incredibly thin and lightweight design",
+      "Class-leading M4 chip performance"
+    ],
+    "cons": [
+      "Very expensive, especially when adding key accessories like the Magic Keyboard",
+      "iPadOS software still limits some professional workflows compared to macOS",
+      "Lacks compatibility with older Apple Pencil models"
+    ],
+    "verdict": "It is an engineering marvel with unparalleled performance and screen quality, though software limitations and high cost keep it aimed squarely at demanding power users.",
+    "link": "https://www.amazon.ae/s?k=Apple+iPad+Pro+13+inch+M4+2024",
+    "sources": []
+  },
+  {
     "date": "2026-12-04",
     "product": "Samsung Galaxy Buds3 Pro",
     "title": "Feature-Rich Premium Earbuds for Samsung Users",
