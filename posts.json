@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-06",
+    "product": "DJI Osmo Pocket 3",
+    "title": "Compact Gimbal Camera Built for Vlogging",
+    "summary": "The DJI Osmo Pocket 3 is a portable handheld video camera featuring a 1-inch CMOS sensor and integrated 3-axis mechanical stabilization. It is tailored for content creators and travelers seeking high-quality, stable video recording in a pocketable design.",
+    "pros": [
+      "Large 1-inch sensor provides strong low-light performance",
+      "Rotatable 2-inch OLED touchscreen for fast switching between vertical and horizontal video",
+      "Smooth 3-axis mechanical stabilization for steady footage"
+    ],
+    "cons": [
+      "Requires a separate case for waterproof protection",
+      "Fixed lens limits zoom versatility",
+      "Higher price point compared to standard action cameras"
+    ],
+    "verdict": "An exceptionally capable travel and vlogging camera for creators who prioritize smooth video stabilization and portability.",
+    "link": "https://www.amazon.ae/s?k=DJI+Osmo+Pocket+3+vlogging+camera",
+    "sources": []
+  },
+  {
     "date": "2026-12-05",
     "product": "Apple iPad Pro 13-inch (M4, 2024)",
     "title": "Ultra-thin flagship tablet with a stunning OLED display",
