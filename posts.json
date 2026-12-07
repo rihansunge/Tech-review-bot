@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-07",
+    "product": "Ray-Ban Meta Smart Glasses",
+    "title": "Stylish eyewear with impressive hands-free audio and camera features",
+    "summary": "The Ray-Ban Meta Smart Glasses integrate a 12MP ultra-wide camera, open-ear speakers, and multi-mic voice capabilities directly into iconic Ray-Ban frame styles. They let users take calls, listen to audio, record 1080p video, and interact with voice assistance without pulling out a smartphone. They suit content creators, tech enthusiasts, and active users who want casual hands-free capture on the go.",
+    "pros": [
+      "Looks and feels like traditional, stylish eyewear",
+      "Surprisingly good open-ear audio and microphone quality",
+      "Convenient hands-free photo and video capture"
+    ],
+    "cons": [
+      "Battery drains quickly during continuous media recording",
+      "Requires the companion app for full functionality and media transfer",
+      "Limited video recording length per clip"
+    ],
+    "verdict": "A well-executed blend of fashion and wearable technology that makes spontaneous hands-free media capture easy.",
+    "link": "https://www.amazon.ae/s?k=Ray-Ban+Meta+Smart+Glasses",
+    "sources": []
+  },
+  {
     "date": "2026-12-06",
     "product": "DJI Osmo Pocket 3",
     "title": "Compact Gimbal Camera Built for Vlogging",
