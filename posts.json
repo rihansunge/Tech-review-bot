@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-09",
+    "product": "Sennheiser Momentum True Wireless 4",
+    "title": "Sennheiser Momentum True Wireless 4: High-Fidelity ANC Earbuds",
+    "summary": "The Sennheiser Momentum True Wireless 4 are flagship wireless earbuds designed for listeners prioritizing sound quality alongside modern features like active noise cancellation. They suit audiophiles, frequent travelers, and everyday users looking for top-tier audio performance and extensive Bluetooth codec support.",
+    "pros": [
+      "Rich, detailed sound signature with deep bass",
+      "Effective active noise cancellation and clear transparency mode",
+      "Supports modern codecs including aptX Lossless and LE Audio"
+    ],
+    "cons": [
+      "Premium price point",
+      "Charging case is somewhat bulkier than main competitors",
+      "Touch controls can occasionally require precise taps"
+    ],
+    "verdict": "An outstanding choice for buyers seeking exceptional sound quality combined with robust feature support and strong ANC.",
+    "link": "https://www.amazon.ae/s?k=Sennheiser+Momentum+True+Wireless+4",
+    "sources": []
+  },
+  {
     "date": "2026-12-08",
     "product": "Samsung Galaxy Ring",
     "title": "Samsung Galaxy Ring: Sleek and Screenless Health Tracking",
