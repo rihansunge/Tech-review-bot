@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-10",
+    "product": "Apple AirPods 4 with Active Noise Cancellation",
+    "title": "Open-Ear Comfort Meets Impressive Noise Cancellation",
+    "summary": "The Apple AirPods 4 with Active Noise Cancellation bring active noise cancelling to an open-ear design powered by Apple's H2 chip. They suit everyday listeners who prefer open-fit earbuds without silicone tips but still want reduced ambient noise and seamless Apple ecosystem integration.",
+    "pros": [
+      "Effective ANC in an open-ear design",
+      "Compact case with wireless charging and built-in speaker",
+      "Seamless switching across Apple devices"
+    ],
+    "cons": [
+      "Less passive isolation than earbud models with silicone tips",
+      "Slightly shorter battery life with ANC turned on",
+      "Lacks stem swipe controls for volume adjustment"
+    ],
+    "verdict": "An ideal choice for users who dislike ear-tip pressure but still want active noise cancellation and easy Apple integration.",
+    "link": "https://www.amazon.ae/s?k=Apple+AirPods+4+with+Active+Noise+Cancellation",
+    "sources": []
+  },
+  {
     "date": "2026-12-09",
     "product": "Sennheiser Momentum True Wireless 4",
     "title": "Sennheiser Momentum True Wireless 4: High-Fidelity ANC Earbuds",
