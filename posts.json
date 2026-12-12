@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-12",
+    "product": "Apple Watch Series 10",
+    "title": "A slimmer design with a larger, brighter display",
+    "summary": "The Apple Watch Series 10 is Apple's thinnest smartwatch to date, featuring a larger screen with improved wide-angle visibility. It is designed for iPhone users who want top-tier fitness tracking, health features like sleep apnea notifications, and everyday smart features in a lightweight package.",
+    "pros": [
+      "Noticeably thinner and lighter profile",
+      "Larger display with better viewing angles",
+      "Faster charging performance"
+    ],
+    "cons": [
+      "Battery life still requires daily charging",
+      "Incremental upgrade for owners of recent Series models"
+    ],
+    "verdict": "The Apple Watch Series 10 delivers a refined design and fantastic display, making it the top smartwatch choice for iPhone users upgrading from older generations.",
+    "link": "https://www.amazon.ae/s?k=Apple+Watch+Series+10",
+    "sources": []
+  },
+  {
     "date": "2026-12-10",
     "product": "Apple AirPods 4 with Active Noise Cancellation",
     "title": "Open-Ear Comfort Meets Impressive Noise Cancellation",
