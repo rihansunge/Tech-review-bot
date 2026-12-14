@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-14",
+    "product": "Google Pixel 8a",
+    "title": "The Smartest Mid-Range Smartphone Choice",
+    "summary": "The Google Pixel 8a is a mid-range smartphone powered by Google's Tensor G3 processor and equipped with a smooth 120Hz OLED display. It suits practical buyers who want flagship-level camera performance, clean Android software, and dependable battery life without paying flagship prices.",
+    "pros": [
+      "Class-leading camera quality for its price point",
+      "Smooth 120Hz display upgrade over predecessors",
+      "Promised 7 years of OS and security updates"
+    ],
+    "cons": [
+      "Relatively slow wired and wireless charging speeds",
+      "Thicker screen bezels than premium competitors",
+      "Tensor G3 chip can warm up under heavy gaming loads"
+    ],
+    "verdict": "The Google Pixel 8a delivers exceptional value for buyers seeking top-tier photo quality and long-term software reliability on a reasonable budget.",
+    "link": "https://www.amazon.ae/s?k=Google+Pixel+8a+unlocked",
+    "sources": []
+  },
+  {
     "date": "2026-12-13",
     "product": "Nothing Ear (2024)",
     "title": "Stylish Wireless Earbuds with Impressive Audio Tuning",
