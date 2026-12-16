@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-16",
+    "product": "PlayStation Portal",
+    "title": "PlayStation Portal: Dedicated Remote Play Handheld",
+    "summary": "The PlayStation Portal is a handheld remote play device built specifically for streaming games directly from a PlayStation 5 console over Wi-Fi. Featuring an 8-inch 1080p display flanked by full-featured DualSense controls, it suits PS5 owners who want to play their library in another room without using the main TV.",
+    "pros": [
+      "Full DualSense haptic feedback and adaptive triggers",
+      "Bright 8-inch 1080p screen at 60Hz",
+      "Comfortable grips for familiar PS5 gameplay"
+    ],
+    "cons": [
+      "Requires a powered-on PS5 and robust home Wi-Fi connection",
+      "No local game storage or standalone media app support",
+      "Lacks standard Bluetooth audio support"
+    ],
+    "verdict": "The PlayStation Portal is a convenient, specialized device for PS5 players seeking an easy way to play around the house without occupying a TV.",
+    "link": "https://www.amazon.ae/s?k=PlayStation+Portal+Remote+Player",
+    "sources": []
+  },
+  {
     "date": "2026-12-15",
     "product": "Samsung Galaxy S24 Ultra",
     "title": "Samsung's Ultimate AI-Powered Flagship Smartphone",
