@@ -1,6 +1,25 @@
 [
   {
     "date": "2026-12-16",
+    "product": "Google Pixel 8 Pro",
+    "title": "Google Pixel 8 Pro: AI Features and Top-Tier Cameras",
+    "summary": "The Google Pixel 8 Pro is Google's flagship smartphone featuring the Tensor G3 chip, a refined design, and an upgraded triple-camera system. It suits users looking for a clean Android experience, advanced AI photo editing tools, and long-term software updates.",
+    "pros": [
+      "Exceptional camera photo quality and creative AI tools",
+      "Bright and sharp 120Hz OLED display",
+      "Promised 7 years of OS updates and security patches"
+    ],
+    "cons": [
+      "Tensor G3 chip trails competitors in heavy gaming performance",
+      "Battery life and charging speeds are fairly average",
+      "Higher launch price than previous Pixel generations"
+    ],
+    "verdict": "The Pixel 8 Pro is a compelling choice for photography enthusiasts and Android purists who want smart software and long-term support.",
+    "link": "https://www.amazon.ae/s?k=Google+Pixel+8+Pro",
+    "sources": []
+  },
+  {
+    "date": "2026-12-16",
     "product": "PlayStation Portal",
     "title": "PlayStation Portal: Dedicated Remote Play Handheld",
     "summary": "The PlayStation Portal is a handheld remote play device built specifically for streaming games directly from a PlayStation 5 console over Wi-Fi. Featuring an 8-inch 1080p display flanked by full-featured DualSense controls, it suits PS5 owners who want to play their library in another room without using the main TV.",
