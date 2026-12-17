@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-17",
+    "product": "Samsung Galaxy Z Flip 6",
+    "title": "Sleek Clamshell Foldable with Upgraded Cameras and Battery",
+    "summary": "The Samsung Galaxy Z Flip 6 is a compact foldable smartphone featuring a 6.7-inch main display and an outer cover screen for quick widgets and notifications. Powered by the Snapdragon 8 Gen 3 processor, it is designed for users seeking flagship performance in a pocket-friendly form factor.",
+    "pros": [
+      "Upgraded 50MP main camera offers significantly better photos",
+      "Larger 4,000mAh battery delivers improved daily battery life",
+      "Durable hinge build with IP48 water resistance rating"
+    ],
+    "cons": [
+      "Cover screen functionality is somewhat limited out of the box",
+      "Pricier than conventional non-folding flagship phones",
+      "Can warm up and throttle under sustained heavy gaming"
+    ],
+    "verdict": "A polished, top-tier choice for buyers who want the fun and convenience of a flip phone without sacrificing daily performance.",
+    "link": "https://www.amazon.ae/s?k=Samsung+Galaxy+Z+Flip+6",
+    "sources": []
+  },
+  {
     "date": "2026-12-16",
     "product": "Google Pixel 8 Pro",
     "title": "Google Pixel 8 Pro: AI Features and Top-Tier Cameras",
