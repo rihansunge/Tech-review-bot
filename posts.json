@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-21",
+    "product": "Garmin Venu 3",
+    "title": "A Versatile Fitness Smartwatch with Great Battery Life",
+    "summary": "The Garmin Venu 3 is a feature-packed GPS smartwatch designed for users who want deep health and activity tracking paired with everyday smartwatch conveniences. It features a bright AMOLED display, advanced sleep coaching, and a built-in microphone for hands-free calls. It is ideal for fitness enthusiasts who prefer multi-day battery life over frequent charging.",
+    "pros": [
+      "Impressive multi-day battery life",
+      "Comprehensive health and sleep tracking",
+      "Vibrant, easy-to-read AMOLED display"
+    ],
+    "cons": [
+      "Relatively high price point",
+      "Limited third-party app ecosystem",
+      "No cellular/LTE option"
+    ],
+    "verdict": "The Garmin Venu 3 is an outstanding smartwatch for fitness-minded individuals seeking accurate health metrics and long battery life.",
+    "link": "https://www.amazon.ae/s?k=Garmin+Venu+3+smartwatch",
+    "sources": []
+  },
+  {
     "date": "2026-12-17",
     "product": "Samsung Galaxy Z Flip 6",
     "title": "Sleek Clamshell Foldable with Upgraded Cameras and Battery",
