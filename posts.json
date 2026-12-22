@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-22",
+    "product": "Apple MacBook Air 15-inch (M3, 2024)",
+    "title": "Sleek Big-Screen Ultraportable Powered by M3",
+    "summary": "The 15-inch MacBook Air (M3, 2024) offers a large display paired with Apple's efficient M3 processor inside a lightweight, fanless design. It suits students, office workers, and general users who want extra screen space without carrying a heavier laptop.",
+    "pros": [
+      "Vibrant 15.3-inch display with thin bezels",
+      "Excellent battery life and silent fanless operation",
+      "Strong everyday performance with the M3 chip"
+    ],
+    "cons": [
+      "Base model starts with only 8GB memory",
+      "Limited port selection",
+      "Lacks a high-refresh-rate display"
+    ],
+    "verdict": "The 15-inch M3 MacBook Air is an ideal choice for anyone seeking a lightweight, large-screen laptop with superb battery life and smooth daily performance.",
+    "link": "https://www.amazon.ae/s?k=Apple+2024+MacBook+Air+15+inch+M3",
+    "sources": []
+  },
+  {
     "date": "2026-12-21",
     "product": "Garmin Venu 3",
     "title": "A Versatile Fitness Smartwatch with Great Battery Life",
