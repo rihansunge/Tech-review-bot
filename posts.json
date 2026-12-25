@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-25",
+    "product": "Bose QuietComfort Ultra Headphones",
+    "title": "Top-Tier Noise Cancellation with Spatial Audio",
+    "summary": "The Bose QuietComfort Ultra Headphones are flagship over-ear wireless headphones featuring industry-leading active noise cancellation and new spatial audio modes. They are tailored for frequent travelers, commuters, and daily listeners who prioritize maximum noise isolation and long-wear comfort.",
+    "pros": [
+      "Class-leading active noise cancellation",
+      "Exceptionally comfortable and lightweight fit",
+      "Immersive Audio mode adds impressive spatial depth"
+    ],
+    "cons": [
+      "High premium price point",
+      "Immersive Audio mode reduces battery life significantly",
+      "Companion app offers limited EQ customization"
+    ],
+    "verdict": "If unmatched noise cancellation and all-day comfort are your top priorities, these flagship headphones are among the best you can buy.",
+    "link": "https://www.amazon.ae/s?k=Bose+QuietComfort+Ultra+Headphones+wireless+noise+cancelling",
+    "sources": []
+  },
+  {
     "date": "2026-12-24",
     "product": "Valve Steam Deck OLED",
     "title": "The Ultimate Handheld PC Gaming Refinement",
