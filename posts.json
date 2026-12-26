@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-26",
+    "product": "ASUS ROG Ally X",
+    "title": "Upgraded Handheld Windows Gaming PC",
+    "summary": "The ASUS ROG Ally X is an updated Windows handheld gaming console featuring a significantly larger battery, increased memory, and refined ergonomics compared to the original model. It suits PC gamers who want to play demanding AAA titles portably with improved endurance and smoother performance.",
+    "pros": [
+      "Substantially expanded 80Wh battery life",
+      "Upgraded 24GB LPDDR5X RAM and 1TB storage",
+      "Improved grip ergonomics and refined joysticks"
+    ],
+    "cons": [
+      "Slightly heavier and thicker than the original model",
+      "Windows 11 interface can still feel clumsy on a touchscreen",
+      "Higher price point than many competitor handhelds"
+    ],
+    "verdict": "The ASUS ROG Ally X is one of the best Windows handhelds available, addressing the original model's biggest flaw with massive battery life gains.",
+    "link": "https://www.amazon.ae/s?k=ASUS+ROG+Ally+X+handheld+gaming+PC",
+    "sources": []
+  },
+  {
     "date": "2026-12-25",
     "product": "Bose QuietComfort Ultra Headphones",
     "title": "Top-Tier Noise Cancellation with Spatial Audio",
