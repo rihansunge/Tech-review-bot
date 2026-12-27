@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-27",
+    "product": "Apple Mac mini (M4, 2024)",
+    "title": "Compact Desktop Powerhouse",
+    "summary": "The 2024 Apple Mac mini packs the fast M4 chip into a dramatically smaller redesigned enclosure. It offers front-facing USB-C ports and starts with 16GB of unified memory, making it a great value desktop for everyday tasks, office work, and creative projects.",
+    "pros": [
+      "Significantly smaller design with convenient front-facing ports",
+      "Strong M4 performance with base RAM upgraded to 16GB",
+      "Quiet and energy-efficient desktop operation"
+    ],
+    "cons": [
+      "Power button is located awkwardly on the bottom underside",
+      "Internal storage upgrades are expensive",
+      "No legacy USB-A ports included"
+    ],
+    "verdict": "A remarkably fast and compact desktop that offers excellent performance and value for everyday users and creators.",
+    "link": "https://www.amazon.ae/s?k=Apple+Mac+mini+M4+2024",
+    "sources": []
+  },
+  {
     "date": "2026-12-26",
     "product": "ASUS ROG Ally X",
     "title": "Upgraded Handheld Windows Gaming PC",
