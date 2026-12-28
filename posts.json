@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-28",
+    "product": "Google Pixel 9 Pro",
+    "title": "Google Pixel 9 Pro: Compact Flagship Powerhouse",
+    "summary": "The Google Pixel 9 Pro is a compact flagship smartphone featuring a bright Super Actua display, Google's Tensor G4 processor, and advanced AI software features. It is ideal for users who want top-tier camera performance and premium build quality without carrying a giant phone.",
+    "pros": [
+      "Exceptional camera setup with versatile optical zoom",
+      "Bright, vibrant Super Actua OLED display",
+      "Refined design with high-end build quality"
+    ],
+    "cons": [
+      "Tensor G4 chip trails top rivals in raw gaming power",
+      "Charging speeds remain relatively slow",
+      "Premium price tag"
+    ],
+    "verdict": "The Pixel 9 Pro delivers one of the finest mobile camera experiences available in a comfortable, compact size.",
+    "link": "https://www.amazon.ae/s?k=Google+Pixel+9+Pro+smartphone",
+    "sources": []
+  },
+  {
     "date": "2026-12-27",
     "product": "Apple Mac mini (M4, 2024)",
     "title": "Compact Desktop Powerhouse",
