@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-29",
+    "product": "DJI Mini 4 Pro",
+    "title": "DJI Mini 4 Pro: Premium Features in a Compact Drone",
+    "summary": "The DJI Mini 4 Pro is an ultra-lightweight, sub-249-gram drone featuring omnidirectional obstacle sensing and high-quality 4K video capture. It is ideal for travelers, vloggers, and hobbyists seeking professional aerial capabilities without strict registration requirements in many regions.",
+    "pros": [
+      "Sub-249g design bypasses heavy registration rules in many countries",
+      "360-degree omnidirectional obstacle sensing improves flight safety",
+      "High-quality 4K/60fps video with native vertical shooting mode"
+    ],
+    "cons": [
+      "Higher price point compared to previous budget Mini models",
+      "Real-world battery life drops noticeably in windy conditions",
+      "Requires a separate microSD card for meaningful video storage"
+    ],
+    "verdict": "The DJI Mini 4 Pro is arguably the best compact drone available for creators who want flagship aerial features in a portable form factor.",
+    "link": "https://www.amazon.ae/s?k=DJI+Mini+4+Pro+drone",
+    "sources": []
+  },
+  {
     "date": "2026-12-28",
     "product": "Google Pixel 9 Pro",
     "title": "Google Pixel 9 Pro: Compact Flagship Powerhouse",
