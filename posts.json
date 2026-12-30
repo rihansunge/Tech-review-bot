@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-30",
+    "product": "Lenovo Legion Go",
+    "title": "Handheld PC Gaming with a Massive Display",
+    "summary": "The Lenovo Legion Go is a Windows-based handheld gaming PC featuring an 8.8-inch 144Hz display, detachable controllers, and an AMD Ryzen Z1 Extreme processor. It suits PC gamers who want a versatile, large-screen portable device capable of playing AAA titles on the go.",
+    "pros": [
+      "Large and sharp 8.8-inch 144Hz display",
+      "Detachable controllers with built-in FPS mouse mode",
+      "Dual USB4 ports for versatile connectivity and charging"
+    ],
+    "cons": [
+      "Bulky and heavier than most competing handhelds",
+      "Battery life is limited during intensive gaming sessions",
+      "Windows 11 navigation can feel clunky on a touchscreen handheld"
+    ],
+    "verdict": "The Lenovo Legion Go is a feature-rich handheld gaming PC ideal for players prioritizing screen size and controller versatility over lightweight portability.",
+    "link": "https://www.amazon.ae/s?k=Lenovo+Legion+Go+gaming+handheld",
+    "sources": []
+  },
+  {
     "date": "2026-12-29",
     "product": "DJI Mini 4 Pro",
     "title": "DJI Mini 4 Pro: Premium Features in a Compact Drone",
