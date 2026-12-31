@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-31",
+    "product": "PlayStation 5 Pro",
+    "title": "Sony's High-End Console Upgrade for Performance Purists",
+    "summary": "The PlayStation 5 Pro is a premium mid-generation refresh designed for gamers seeking enhanced graphical performance and higher frame rates on modern displays. It features a significantly upgraded GPU, AI-driven upscaling via PlayStation Spectral Super Resolution, and a larger 2TB internal SSD. It suits dedicated console players who want the crispest visuals and smoothest gameplay without building a gaming PC.",
+    "pros": [
+      "Improved GPU for higher frame rates and enhanced ray tracing",
+      "PSSR AI upscaling technology for visual clarity",
+      "Generous 2TB base internal storage"
+    ],
+    "cons": [
+      "High price tag compared to standard models",
+      "Disc drive and vertical stand are sold separately",
+      "Visual improvements depend heavily on individual game updates"
+    ],
+    "verdict": "The PS5 Pro delivers noticeable performance boosts for demanding players, though its steep price makes it best suited for hardcore enthusiasts.",
+    "link": "https://www.amazon.ae/s?k=PlayStation+5+Pro+console",
+    "sources": []
+  },
+  {
     "date": "2026-12-30",
     "product": "Lenovo Legion Go",
     "title": "Handheld PC Gaming with a Massive Display",
