@@ -1,5 +1,24 @@
 [
   {
+    "date": "2027-01-01",
+    "product": "Logitech MX Keys S",
+    "title": "Logitech MX Keys S: Quiet, Multi-Device Productivity Keyboard",
+    "summary": "The Logitech MX Keys S is a low-profile wireless keyboard designed for office productivity and multi-device setups. It features quiet, laptop-style keys with spherically dished caps, customizable backlighting, and support for multi-OS workflow automation via Logi Options+. It best suits professionals and remote workers who type heavily throughout the day and want a comfortable, whisper-quiet experience.",
+    "pros": [
+      "Comfortable low-profile typing with dished keys",
+      "Seamless switching between up to three connected devices",
+      "Smart backlighting that activates as hands approach"
+    ],
+    "cons": [
+      "Fixed flat angle with no tilt adjustment feet",
+      "Requires Logi Options+ software to unlock full customization",
+      "Cannot be used in wired mode (USB cable is for charging only)"
+    ],
+    "verdict": "The Logitech MX Keys S is a top-tier choice for professionals seeking a quiet, high-quality membrane keyboard for multi-device desktop setups.",
+    "link": "https://www.amazon.ae/s?k=Logitech+MX+Keys+S+wireless+keyboard",
+    "sources": []
+  },
+  {
     "date": "2026-12-31",
     "product": "PlayStation 5 Pro",
     "title": "Sony's High-End Console Upgrade for Performance Purists",
